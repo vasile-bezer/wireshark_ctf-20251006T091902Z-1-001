@@ -1,0 +1,1 @@
+webmaster, leopardo, leopardocompany, admin, password, flag, 2020, 5432,
